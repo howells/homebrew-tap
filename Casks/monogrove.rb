@@ -2,8 +2,7 @@ cask "monogrove" do
   version "0.4.0"
   sha256 "d27395bdbb9884eab35a1c51f0736ac5ceacc0690edfd8f192acc65a724b5a88"
 
-  url "https://github.com/howells/monogrove-releases/releases/download/v#{version}/Monogrove-#{version}.dmg",
-      verified: "github.com/howells/monogrove-releases/"
+  url "https://github.com/howells/monogrove-releases/releases/download/v#{version}/Monogrove-#{version}.dmg"
   name "Monogrove"
   desc "Dependency health for monorepos"
   homepage "https://monogrove.com/"

@@ -6,6 +6,7 @@ Custom Homebrew formulas + casks.
 
 ```bash
 brew tap howells/tap
+brew trust howells/tap
 ```
 
 ## Casks (macOS apps)
