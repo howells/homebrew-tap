@@ -13,13 +13,13 @@ brew trust howells/tap
 
 ### monogrove
 
-Dependency health for monorepos — desktop app.
+Find outdated and vulnerable npm packages across all your JavaScript projects. Installs the Mac app and the `monogrove` command.
 
 ```bash
 brew install --cask howells/tap/monogrove
 ```
 
-Auto-updates via the in-app Sparkle banner.
+Checks for updates in the app and gives you the Homebrew upgrade command.
 
 ## Formulas (CLI tools)
 

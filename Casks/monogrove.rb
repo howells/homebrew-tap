@@ -1,10 +1,10 @@
 cask "monogrove" do
-  version "0.4.3"
-  sha256 "1b9d238e9e69f026ab73dea036afea2fd0561a2dfe91abd887da530079d3cdd6"
+  version "0.4.4"
+  sha256 "3bb99211b87c463cdb89180bbb11d69bce1bfdb82cb09a2e396e5de5f7ee975f"
 
   url "https://github.com/howells/monogrove-releases/releases/download/v#{version}/Monogrove-#{version}.dmg"
   name "Monogrove"
-  desc "Dependency health for monorepos"
+  desc "Find outdated and vulnerable npm packages across your projects"
   homepage "https://monogrove.com/"
 
   # Monogrove publishes a Sparkle-format appcast even though the native app
