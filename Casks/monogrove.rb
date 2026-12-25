@@ -1,6 +1,6 @@
 cask "monogrove" do
-  version "0.4.4"
-  sha256 "3bb99211b87c463cdb89180bbb11d69bce1bfdb82cb09a2e396e5de5f7ee975f"
+  version "0.4.5"
+  sha256 "8ab4c77737616e57dc12f85f643acb09a109b321c9795d646163bf7d6e5662bf"
 
   url "https://github.com/howells/monogrove-releases/releases/download/v#{version}/Monogrove-#{version}.dmg"
   name "Monogrove"
